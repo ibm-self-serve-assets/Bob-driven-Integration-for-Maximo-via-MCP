@@ -1,0 +1,21 @@
+JPNUM,DESCRIPTION,JPDURATION,STATUS,JOBTYPE,PLUSCJPREVNUM
+HVAC-PM-001,Quarterly HVAC System Inspection,4.0,ACTIVE,PM,0
+HVAC-PM-002,Monthly Air Handler Maintenance,2.5,ACTIVE,PM,0
+ELEC-INSP-001,Annual Electrical Panel Safety Check,2.0,ACTIVE,PM,0
+ELEC-INSP-002,Emergency Generator Monthly Test,1.5,ACTIVE,PM,0
+PUMP-PM-001,Monthly Pump System Check,3.0,ACTIVE,PM,0
+PUMP-PM-002,Quarterly Pump Overhaul,8.0,ACTIVE,PM,0
+PLUMB-PM-001,Bi-Annual Plumbing System Inspection,3.5,ACTIVE,PM,0
+PLUMB-PM-002,Monthly Backflow Preventer Test,1.0,ACTIVE,PM,0
+FIRE-PM-001,Quarterly Fire Alarm System Test,2.0,ACTIVE,PM,0
+FIRE-PM-002,Annual Fire Suppression Inspection,4.0,ACTIVE,PM,0
+ROOF-PM-001,Semi-Annual Roof Inspection,2.5,ACTIVE,PM,0
+ROOF-PM-002,Quarterly Drain Cleaning,1.5,ACTIVE,PM,0
+ELEVATOR-PM-001,Monthly Elevator Safety Inspection,3.0,ACTIVE,PM,0
+ELEVATOR-PM-002,Annual Elevator Load Test,6.0,ACTIVE,PM,0
+BOILER-PM-001,Monthly Boiler Inspection,2.0,ACTIVE,PM,0
+BOILER-PM-002,Annual Boiler Certification,8.0,ACTIVE,PM,0
+LIGHTING-PM-001,Quarterly Emergency Lighting Test,1.5,ACTIVE,PM,0
+LIGHTING-PM-002,Annual Exterior Lighting Maintenance,3.0,ACTIVE,PM,0
+DOOR-PM-001,Quarterly Automatic Door Service,2.0,ACTIVE,PM,0
+SECURITY-PM-001,Monthly Access Control System Check,1.5,ACTIVE,PM,0
